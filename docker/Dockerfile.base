@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/ocaml:f1cfce2
+FROM ghcr.io/cyber-dojo-languages/ocaml:532bf0f@sha256:e6df47928dc10b2e4b6d9e67727311f8f96218804ab836a4e7d320a89c92fe82
 LABEL maintainer=jon@jaggersoft.com
 
 COPY install.sh .
